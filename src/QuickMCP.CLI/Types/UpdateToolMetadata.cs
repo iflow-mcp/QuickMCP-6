@@ -1,0 +1,2 @@
+﻿namespace QuickMCP.CLI.Types;
+
